@@ -1,0 +1,6 @@
+{
+  "name": "StratifyDx",
+  "description": "Healthcare Diabetes Risk Stratification App. Built with 4 machine learning models (Logistic Regression, Random Forest, XGBoost, and MLP) and population analytics dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
